@@ -1,4 +1,4 @@
-[wiki home](Home) | [contributing](Contributing_to_pandas-vet) | [installation](Installation_Instructions) | [documentation](pandas-vet_documentation)
+[wiki home](Home) | [installation](Installation_Instructions) | [contributing](Contributing_to_pandas-vet) | [documentation](pandas-vet_documentation)
 
 # Simple Tools for Exploring the Python AST During Development of `pandas-vet`                                                                                          
 
