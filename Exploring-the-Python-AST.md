@@ -1,3 +1,5 @@
+[wiki home](Home) | [contributing]() | [installation]() | [documentation]()
+
 # Simple Tools for Exploring the Python AST During Development of `pandas-vet`                                                                                          
 
 ## Option 1: Using the standard library
