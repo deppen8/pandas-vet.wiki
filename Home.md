@@ -2,6 +2,8 @@
 
 # Welcome to the pandas-vet wiki!
 
+We have very limited content at present.  Please feel free to contribute as appropriate.  
+
 ## [Installation](Installation_Instructions)
 
 ## [Contributing](Contributing_to_pandas-vet)
