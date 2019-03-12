@@ -91,5 +91,11 @@ python astvisualizer.py "df = pd.read_csv('raw_data.csv', 'r')"
 ```
 
 Output:
-file: pd.read_csv.pdf
+Creates the files `Digraph.gv` and `Digraph.gv.pdf`.
+
 ![df = pd.read_csv('raw_data', 'r')](pd.read_csv.pdf)
+
+To process code from a separate file,
+```
+python astvisualizer.pdf -f code.py
+```
